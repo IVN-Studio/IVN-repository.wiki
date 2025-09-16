@@ -1,28 +1,28 @@
 <details>
 <summary> ⭐Web </summary>
 
-&nbsp;&nbsp;⭐⭐[WriteUp](web-writeup)
+&ensp;&ensp;⭐⭐[WriteUp](web-writeup)
 </details>
 </details>
 
 <details>
 <summary> 🍭Pwn </summary>
 
-🍭🍭[WriteUp](pwn-writeup)
+&ensp;&ensp;🍭🍭[WriteUp](pwn-writeup)
 </details>
 
 
 <details>
 <summary> 🍦Reverse </summary>
 
-🍦🍦[WriteUp](reverse-writeup)
+&ensp;&ensp;🍦🍦[WriteUp](reverse-writeup)
 </details>
 
 
 <details>
 <summary> 🔒Crypto </summary>
 
-🔒🔒[WriteUp](crypto-writeup)
+&ensp;&ensp;🔒🔒[WriteUp](crypto-writeup)
 </details>
 </details>
 
@@ -30,7 +30,7 @@
 <details>
 <summary> 🍩Misc </summary>
 
-🍩🍩[WriteUp](misc-writeup)
+&ensp;&ensp;🍩🍩[WriteUp](misc-writeup)
 </details>
 </details>
 
