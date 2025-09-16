@@ -11,7 +11,7 @@
   <details>
   <summary> 🍭🍭WriteUp </summary>
 
-  &ensp;&ensp;🍭🍭🍭[your-filename](your-filename)
+  &ensp;&ensp;🍭🍭🍭[your filename](your-filename)
 
   </details>
 </details>
