@@ -15,9 +15,10 @@
 
 <details>
 <summary> Misc </summary>
-<details>
+* [file](file)
+* <details>
   <summary> WriteUp </summary>
-</details>
+  </details>
 </details>
 
 <!-- 📁折叠模式模板 -->
