@@ -30,9 +30,9 @@
 
 
 <details>
-<summary> ⭐Misc </summary>
+<summary> 🍩Misc </summary>
 <details>
-<summary> ⭐⭐WriteUp </summary>
+<summary> 🍩🍩WriteUp </summary>
 </details>
 </details>
 
