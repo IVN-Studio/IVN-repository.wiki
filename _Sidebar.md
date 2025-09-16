@@ -1,17 +1,21 @@
-## Getting Started
+## Web
 * [Home](Home)
 * [Installation](Installation)
 * [Quick Start](Quick-Start)
 
-## User Guide
+## Pwn
 * [Configuration](Configuration)
 * [Troubleshooting](Troubleshooting)
 * [FAQ](FAQ)
 
-## Development
+## Reverse
 * [Contributing Guidelines](Contributing-Guidelines)
 * [Building from Source](Building-from-Source)
 
-## Additional Information
+## Crypto
+* [Changelog](Changelog)
+* [License](License)
+
+## Misc
 * [Changelog](Changelog)
 * [License](License)
