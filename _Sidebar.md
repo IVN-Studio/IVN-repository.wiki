@@ -1,17 +1,32 @@
-* **Web**
-  * **WriteUp**
+<details>
+<summary> ⭐Web </summary>
+<details>
+<summary> ⭐⭐WriteUp </summary>
+</details>
+</details>
 
-* **Pwn**
-  * **WriteUp**
+<details>
+<summary> ⭐Pwn </summary>
+<details>
+<summary> ⭐⭐WriteUp </summary>
+</details>
+</details>
 
 
-* **Reverse**
-  * **WriteUp**
-  * [file](filename)
+<details>
+<summary> ⭐Reverse </summary>
+<details>
+<summary> ⭐⭐WriteUp </summary>
+</details>
+</details>
 
 
-* **Crypto**
-  * **WriteUp**
+<details>
+<summary> ⭐Crypto </summary>
+<details>
+<summary> ⭐⭐WriteUp </summary>
+</details>
+</details>
 
 
 <details>
