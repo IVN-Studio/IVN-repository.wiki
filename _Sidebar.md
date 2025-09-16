@@ -7,6 +7,7 @@
 </details>
 
 <details>
+[text](url)
 <summary> 🍭Pwn </summary>
 🍭🍭[text](url)
 </details>
