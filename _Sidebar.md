@@ -1,8 +1,13 @@
 <details>
 <summary> ⭐Web </summary>
 
-&ensp;&ensp;⭐⭐[WriteUp](web-writeup)
-</details>
+  <details>
+  <summary> ⭐⭐WriteUp </summary>
+
+  <!-- 参考模板即为下面一行 -->
+  &ensp;&ensp;⭐⭐⭐[your filename](your-filename)
+
+  </details>
 </details>
 
 <details>
@@ -11,32 +16,46 @@
   <details>
   <summary> 🍭🍭WriteUp </summary>
 
+  <!-- 参考模板即为下面一行 -->
   &ensp;&ensp;🍭🍭🍭[your filename](your-filename)
 
   </details>
 </details>
 
-
 <details>
 <summary> 🍦Reverse </summary>
 
-&ensp;&ensp;🍦🍦[WriteUp](reverse-writeup)
-</details>
+  <details>
+  <summary> 🍦🍦WriteUp </summary>
 
+  <!-- 参考模板即为下面一行 -->
+  &ensp;&ensp;🍦🍦🍦[your filename](your-filename)
+
+  </details>
+</details>
 
 <details>
 <summary> 🔒Crypto </summary>
 
-&ensp;&ensp;🔒🔒[WriteUp](crypto-writeup)
-</details>
-</details>
+  <details>
+  <summary> 🔒🔒WriteUp </summary>
 
+  <!-- 参考模板即为下面一行 -->
+  &ensp;&ensp;🔒🔒🔒[your filename](your-filename)
+
+  </details>
+</details>
 
 <details>
 <summary> 🍩Misc </summary>
 
-&ensp;&ensp;🍩🍩[WriteUp](misc-writeup)
-</details>
+  <details>
+  <summary> 🍩🍩WriteUp </summary>
+
+  <!-- 参考模板即为下面一行 -->
+  &ensp;&ensp;🍩🍩🍩[your filename](your-filename)
+
+  </details>
 </details>
 
 <!-- 📁折叠模式模板 -->
