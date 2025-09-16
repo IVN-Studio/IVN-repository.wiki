@@ -1,7 +1,5 @@
 * **Web**
-* [Home](Home)
-* [Installation](Installation)
-* [Quick Start](Quick-Start)
+  * **WriteUp**
 
 ## Pwn
 * [Configuration](Configuration)
