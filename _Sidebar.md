@@ -14,10 +14,10 @@
 
 
 <details>
-  <summary><strong> Misc </strong></summary>
-  <details>&emsp;
-    <summary><strong> WriteUp </strong></summary>
-  </details>
+<summary><strong> Misc </strong></summary>
+&emsp;<details>
+&emsp;<summary><strong> WriteUp </strong></summary>
+&emsp;</details>
 </details>
 
 <!-- 📁折叠模式模板 -->
