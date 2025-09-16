@@ -6,9 +6,9 @@
 </details>
 
 <details>
-<summary> ⭐Pwn </summary>
+<summary> 🍭Pwn </summary>
 <details>
-<summary> ⭐⭐WriteUp </summary>
+<summary> 🍭🍭WriteUp </summary>
 </details>
 </details>
 
