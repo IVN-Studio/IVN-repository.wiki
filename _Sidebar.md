@@ -7,7 +7,7 @@
 
 <details>
 <summary> 🍭Pwn </summary>
-🍭🍭[WriteUp]:(pwn-writeup)
+🍭🍭 [writeup](pwn-writeup)
 </details>
 
 
