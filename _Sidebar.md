@@ -1,5 +1,5 @@
 * **Web**
-  * **WriteUp**
+ * **WriteUp**
 
 ## Pwn
 * [Configuration](Configuration)
