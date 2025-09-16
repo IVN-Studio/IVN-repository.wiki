@@ -6,7 +6,7 @@
 ## Pwn
 * [Configuration](Configuration)
 * [Troubleshooting](Troubleshooting)
-* [FAQ](FAQ)
+* [FAQ]
 
 ## Reverse
 * [Contributing Guidelines](Contributing-Guidelines)
