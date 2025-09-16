@@ -1,3 +1,4 @@
+[text](url)
 <details>
 <summary> ⭐Web </summary>
 <details>
