@@ -15,9 +15,9 @@
 
 <details>
 <summary><strong> Misc </strong></summary>
-&emsp;<details>
-&emsp;<summary><strong> WriteUp </strong></summary>
-&emsp;</details>
+&ensp;<details>
+&ensp;<summary><strong> WriteUp </strong></summary>
+&ensp;</details>
 </details>
 
 <!-- 📁折叠模式模板 -->
