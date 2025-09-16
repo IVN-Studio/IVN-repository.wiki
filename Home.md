@@ -1,1 +1,1 @@
-Welcome to the IVN-CTFResources wiki!
+Welcome to the IVN-Studio wiki!
