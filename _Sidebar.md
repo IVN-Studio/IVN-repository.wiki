@@ -11,7 +11,7 @@
   <details>
   <summary> 🍭🍭WriteUp </summary>
 
-  &ensp;&ensp;🍭🍭🍭[WriteUp](pwn-writeup)
+  &ensp;&ensp;🍭🍭🍭[Example](pwn-example)
 
   </details>
 </details>
