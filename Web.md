@@ -1,1 +1,1 @@
-This is a Web folder.
+This is a web folder.
