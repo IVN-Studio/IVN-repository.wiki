@@ -1,7 +1,7 @@
 <details>
 <summary> ⭐Web </summary>
 
-$ensp;⭐⭐[WriteUp](web-writeup)
+&nbsp;⭐⭐[WriteUp](web-writeup)
 </details>
 </details>
 
