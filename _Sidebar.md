@@ -13,12 +13,12 @@
   * **WriteUp**
 
 
-&emsp;<details>
-&emsp;<summary><strong> Misc </strong></summary>
-&ensp;&emsp;<details>
-&ensp;&emsp;<summary><strong> WriteUp </strong></summary>
-&ensp;&emsp;</details>
-&emsp;</details>
+<details>
+<summary><strong> Misc </strong></summary>
+　<details>
+　<summary><strong> WriteUp </strong></summary>
+　</details>
+</details>
 
 <!-- 📁折叠模式模板 -->
 <!--
