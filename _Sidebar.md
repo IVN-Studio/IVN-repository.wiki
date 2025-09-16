@@ -1,7 +1,7 @@
 <details>
 <summary> ⭐Web </summary>
 
-⭐⭐[WriteUp](web-writeup)
+ ⭐⭐[WriteUp](web-writeup)
 </details>
 </details>
 
