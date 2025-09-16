@@ -1,19 +1,17 @@
 * **Web**
   * **WriteUp**
 
-## Pwn
-* [Configuration](Configuration)
-* [Troubleshooting](Troubleshooting)
-* [FAQ](FAQ)
+* **Pwn**
+  * **WriteUp**
 
-## Reverse
-* [Contributing Guidelines](Contributing-Guidelines)
-* [Building from Source](Building-from-Source)
 
-## Crypto
-* [Changelog](Changelog)
-* [License](License)
+* **Reverse**
+  * **WriteUp**
 
-## Misc
-* [Changelog](Changelog)
-* [License](License)
+
+* **Crypto**
+  * **WriteUp**
+
+
+* **Misc**
+  * **WriteUp**
