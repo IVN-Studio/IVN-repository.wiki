@@ -7,7 +7,7 @@
 
 <details>
 <summary> 🍭Pwn </summary>
-🍭🍭[writeup](pwn-writeup)
+🍭🍭[text](url)
 </details>
 
 
