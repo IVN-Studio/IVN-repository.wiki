@@ -15,7 +15,7 @@
 
 <details>
   <summary><strong> Misc </strong></summary>
-  &emsp;<details>
+  <details>&emsp;
     <summary><strong> WriteUp </strong></summary>
   </details>
 </details>
