@@ -22,9 +22,9 @@
 
 
 <details>
-<summary> ⭐Crypto </summary>
+<summary> 🔒Crypto </summary>
 <details>
-<summary> ⭐⭐WriteUp </summary>
+<summary> 🔒🔒WriteUp </summary>
 </details>
 </details>
 
