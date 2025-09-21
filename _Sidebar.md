@@ -8,7 +8,7 @@
   <!-- 参考模板即为下面一行 -->
   &ensp;&ensp;⭐⭐⭐[your filename](your-filename)
 
-  &ensp;&ensp;⭐⭐⭐[NO.GFSJ0424-WriteUp-by-Binary.](NO.GFSJ0424-WriteUp-by-Binary.)
+  &ensp;&ensp;⭐⭐⭐[NO.GFSJ0424 WriteUp by Binary.](NO.GFSJ0424-WriteUp-by-Binary.)
 
   </details>
 </details>
